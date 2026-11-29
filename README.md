@@ -14,6 +14,5 @@ I'm a product engineer who builds beneficial human-centered technology :)
 * **AXLE Lab: Assistive Tech** - built VLM-powered recipe assistant for blind and low-vision cooks
 
 ### What I do for fun
-* Put on film screenings for all of UC Berkeley @SUPERB 
+* Put on film screenings for all of UC Berkeley @SUPERB
 * Teach! Previously, I TA-ed computer systems for 18-213/613 @CMU
-* Consume media - books, movies, music, and more
