@@ -1,6 +1,6 @@
 ## Hi, I'm Kaitlyn!
 
-I'm a product engineer who builds beneficial human-centered technology :)
+I'm a product engineer/manager who builds beneficial human-centered technology :)
 
 ### What I've built
 * **[beni: SMS Insurance Agent](https://github.com/kaiiitlynng/beni)** - reads your plan, surfaces hidden benefits, and schedules care for young adults
